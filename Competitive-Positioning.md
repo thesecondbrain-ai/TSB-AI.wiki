@@ -37,6 +37,9 @@ Its primary differentiation lies in:
 The system adapts not only what is taught, but how it is taught.
 
 ---
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7f713192-4431-4a2a-aa25-7c03613f8ebe" width="500">
+</div>
 
 ## Comparison Summary
 
