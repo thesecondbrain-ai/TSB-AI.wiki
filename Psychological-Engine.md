@@ -9,6 +9,10 @@ Unlike conventional tutoring systems that respond only to academic queries, this
 It operates before the content layer.
 
 ---
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/b9dd0aba-ed6c-46b9-b3e0-b5d8572f4d93" width="900">
+</div>
+
 
 ## Why Psychological Modeling Matters
 
