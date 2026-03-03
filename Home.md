@@ -79,7 +79,12 @@ The system is modular, privacy-aware, and scalable.
 - Focus-state support systems
 - Companion device experimentation
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a40d1ec3-850b-4a98-bcbf-791116c72a18" width="900">
+</div>
+
 ---
+
 
 ## Privacy & Data Philosophy
 
