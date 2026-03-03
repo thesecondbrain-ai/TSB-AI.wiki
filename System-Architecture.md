@@ -1,10 +1,13 @@
 # System Architecture
 
 ## Overview
-
+<div align="center">
+  
 TSB AI is built as a modular, scalable intelligence system.
 
 It separates psychological modeling, adaptive logic, and content delivery into distinct layers to ensure flexibility and long-term extensibility.
+<img src="https://github.com/user-attachments/assets/f13d7f40-53ad-4497-80c4-35f00227ffac" width="700">
+</div>
 
 ---
 
